@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Allow: /feed.php
+Allow: /post_view.php
+Allow: /register.php
+Allow: /login.php
+
+# ห้าม crawl ส่วน admin และ API
+Disallow: /admin/
+Disallow: /api/
+Disallow: /member/
+Disallow: /includes/
+Disallow: /uploads/
+Disallow: /gen_hash.php
+
+# Sitemap
+Sitemap: https://rodtiid.com/sitemap.php

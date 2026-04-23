@@ -1,0 +1,4 @@
+[23-Mar-2026 08:44:33 UTC] DB Connection Error: SQLSTATE[HY000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES)
+[23-Mar-2026 08:45:21 UTC] DB Connection Error: SQLSTATE[HY000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES)
+[23-Mar-2026 08:46:13 UTC] DB Connection Error: SQLSTATE[HY000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES)
+[23-Mar-2026 08:46:21 UTC] DB Connection Error: SQLSTATE[HY000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES)
